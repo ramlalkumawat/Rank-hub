@@ -1,0 +1,8 @@
+# Sole owner approval required across the repository (see docs/OWNERSHIP_AND_GOVERNANCE.md)
+*                   @ramlalkumawat
+/apps/api/          @ramlalkumawat
+/packages/          @ramlalkumawat
+/infrastructure/    @ramlalkumawat
+/.github/           @ramlalkumawat
+/docs/              @ramlalkumawat
+/AGENTS.md          @ramlalkumawat

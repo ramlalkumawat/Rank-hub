@@ -1,0 +1,64 @@
+{
+  "brand": "RankHub",
+  "nav": {
+    "exams": "Exams",
+    "mockTests": "Mock Tests",
+    "practice": "Practice",
+    "resources": "Study Material",
+    "login": "Log in",
+    "register": "Start Free",
+    "dashboard": "Dashboard"
+  },
+  "hero": {
+    "badge": "100% Free for All Aspirants • Bilingual EN & HI",
+    "title": "Prepare smarter for India's competitive exams",
+    "subtitle": "Discover exam patterns and syllabi, practice bilingual questions, attempt server-timed CBT mock tests, and track honest performance analytics in one unified platform.",
+    "searchPlaceholder": "Search exams (e.g. SSC CGL, IBPS PO, RRB NTPC, UPSC)...",
+    "searchCta": "Search",
+    "primaryCta": "Explore Exams",
+    "secondaryCta": "Create Free Account"
+  },
+  "home": {
+    "categoriesTitle": "Exam Categories",
+    "popularExamsTitle": "Popular Examinations",
+    "popularExamsEmpty": "Connect the backend API and run the database seed to load examinations.",
+    "featuresTitle": "Built for serious exam preparation",
+    "features": {
+      "cbtTitle": "Realistic CBT Exam Engine",
+      "cbtDesc": "Server-authoritative timer, 5-state question palette, negative marking, and safe resume after refresh or disconnect.",
+      "bilingualTitle": "Native English & Hindi",
+      "bilingualDesc": "Clean Devanagari typography with seamless switching across UI, questions, and explanations.",
+      "analyticsTitle": "Honest Performance Analytics",
+      "analyticsDesc": "Track accuracy, speed, and weak topics based strictly on your real attempts — zero fabricated rankings."
+    },
+    "freeBannerTitle": "Free to learn, built to scale",
+    "freeBannerDesc": "No paywalls, no checkout screens, and no locked mock tests at launch."
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Sign in to continue your preparation",
+    "registerTitle": "Create your free account",
+    "registerSubtitle": "Prepare for SSC, Banking, Railway, UPSC, and more",
+    "fullName": "Full name",
+    "email": "Email address",
+    "password": "Password",
+    "language": "Preferred language",
+    "signIn": "Sign in",
+    "createAccount": "Create free account",
+    "noAccount": "New to RankHub?",
+    "haveAccount": "Already have an account?"
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "emptyTitle": "Your preparation dashboard is ready",
+    "emptyDesc": "Select a target exam or attempt your first demo mock test to start tracking accuracy, speed, and weak topics.",
+    "browseExams": "Browse Exams",
+    "logout": "Log out"
+  },
+  "common": {
+    "demoBadge": "DEMO CONTENT",
+    "loading": "Loading...",
+    "retry": "Try again",
+    "viewDetails": "View details"
+  }
+}

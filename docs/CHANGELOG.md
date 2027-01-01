@@ -6,6 +6,15 @@ All notable changes to this project are documented here. Format follows [Keep a 
 
 ## [Unreleased]
 
+### Phase 2 Foundation + Initial Backend/Frontend Slice (2026-12-30)
+#### Added
+- Documentation suite completed: `README.md`, `ER_DIAGRAM.md`, `AUTHENTICATION.md`, `TEST_ENGINE.md`, `SECURITY.md`, `DEPLOYMENT.md`, `TESTING_STRATEGY.md`, `TEAM_OWNERSHIP.md`, `PROGRESS_LOG.md`.
+- PNPM monorepo root (`package.json`, `pnpm-workspace.yaml`, `docker-compose.yml`), `.github/CODEOWNERS` (`@ramlalkumawat`), `.github/workflows/ci.yml`.
+- Shared packages: `packages/config`, `packages/types`, `packages/validation` (Zod).
+- Backend API (`apps/api`): NestJS 10 modular monolith, Zod env validator, global response/error envelopes, Swagger OpenAPI (`/api/docs`), Helmet, CORS, cookie-parser, normalized Prisma 6 schema (PostgreSQL 16), idempotent DEMO seed script (`12` categories, `15` exams, `4` subjects, demo SSC CGL pattern, bilingual demo questions & starter mini-mock).
+- Backend modules implemented: `HealthModule` (`/health/live`, `/health/ready`), `AuthModule` (Argon2id register/login/logout, rotating `HttpOnly` refresh cookies with family reuse detection, `/auth/me`), `ExamsModule` (`/exam-categories`, `/exams`, `/exams/:slug`), and deterministic `evaluateTestAttempt` engine (`DECIMAL`/cent precision) with 5 passing Jest unit tests.
+- Unified Frontend (`apps/web`): Next.js 15 App Router + React 19 + Tailwind CSS + Design Tokens + `Inter`/`Noto Sans Devanagari`/`JetBrains Mono` + EN/HI dictionaries + `LanguageToggle` + TanStack Query + single-flight cookie refresh API client + route-protection middleware + `sitemap.xml` / `robots.txt` + Homepage (`/`), `/exams`, `/exams/[slug]`, `/login`, `/register`, and protected `/dashboard` shell.
+
 ### Phase 0 — Documentation & Foundation (2026-12-30)
 #### Added
 - Inspected workspace (`c:\Users\ramla\OneDrive\Desktop\rank-hub`) and confirmed empty repository starting state (Node `v22.24.0`, npm `10.9.9`, pnpm `10.15.1`, Git `2.49.0`).
